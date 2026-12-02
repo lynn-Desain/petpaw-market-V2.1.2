@@ -1,0 +1,20 @@
+{
+  "name": "petpaw-petshop",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Petpaw petshop and grooming management web application - Vercel deployment build",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node scripts/build-vercel.js",
+    "check": "node --check server.js && node --check app.js && node --check api/[...path].js",
+    "test:vercel": "node scripts/smoke-vercel.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "web-push": "^3.6.7",
+    "@aws-sdk/client-s3": "^3.750.0"
+  }
+}

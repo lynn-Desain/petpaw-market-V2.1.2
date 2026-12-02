@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7fbff" />
+  <meta name="description" content="Petpaw Samarinda - petshop, grooming profesional, penitipan hewan, dan antar jemput." />
+  <title>Petpaw — Care that feels like home</title>
+  <link rel="icon" href="/assets/petpaw-mark.svg" type="image/svg+xml" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/styles.css?v=20261202-2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#home" aria-label="Petpaw beranda">
+        <span class="brand-mark">p<span>✦</span></span>
+        <span class="brand-copy"><strong>petpaw</strong><small>care that feels like home</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#home" data-i18n="navHome">Beranda</a>
+        <a href="#catalog" data-i18n="navCatalog">Katalog</a>
+        <a href="#services" data-i18n="navServices">Layanan</a>
+        <a href="#about" data-i18n="navAbout">Tentang</a>
+        <a href="#partnership" data-i18n="navPartnership">Kerja sama</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="languageBtn" aria-label="Ganti bahasa" title="Bahasa">ID</button>
+        <button class="icon-btn" id="themeBtn" aria-label="Ganti tema" title="Mode gelap"><span id="themeIcon">☾</span></button>
+        <button class="cart-btn" id="openCartBtn" aria-label="Buka keranjang"><span>Keranjang</span><b id="cartCount">0</b></button>
+        <button class="btn btn-primary btn-small" id="loginBtn">Masuk</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-section" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> PET CARE • PETSHOP • SAMARINDA</div>
+          <h1>Teman terbaik<br />untuk <em>teman kecilmu.</em></h1>
+          <p>Semua kebutuhan hewan kesayangan dalam satu tempat. Belanja perlengkapan, booking grooming, atau titipkan mereka dengan perawatan penuh perhatian.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#catalog">Jelajahi katalog <span>↗</span></a>
+            <a class="btn btn-outline" href="#services">Lihat layanan</a>
+          </div>
+          <div class="hero-trust">
+            <div class="avatar-stack"><span>🐶</span><span>🐱</span><span>🐾</span></div>
+            <div><strong>Care made personal</strong><small>Untuk setiap paw, setiap hari.</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-photo"><div class="hero-photo-top"><span>HAPPY PETS</span><span>✦</span></div><div class="hero-pet-art"><span class="pet-cat">🐱</span><span class="pet-dog">🐶</span></div><div class="hero-photo-bottom"><b>Good care,<br />good life.</b><span>✳</span></div></div>
+          <div class="float-card float-card-left"><span class="float-icon">♡</span><div><b>Gentle care</b><small>Dengan sepenuh hati</small></div></div>
+          <div class="float-card float-card-right"><span class="float-icon blue">✦</span><div><b>Easy booking</b><small>Jadwal dalam genggaman</small></div></div>
+        </div>
+      </div>
+      <div class="hero-bottom wrap"><span><i>✦</i> Grooming profesional</span><span><i>✦</i> Penitipan nyaman</span><span><i>✦</i> Antar jemput Samarinda</span><span><i>✦</i> Produk pilihan</span></div>
+    </section>
+
+    <section class="section section-soft" id="catalog">
+      <div class="wrap">
+        <div class="section-heading split-heading"><div><div class="eyebrow">SHOP THE ESSENTIALS</div><h2>Perlengkapan pilihan,<br /><em>untuk sahabatmu.</em></h2></div><p>Temukan makanan, minuman, perawatan, hingga aksesori favorit. Klik foto produk untuk melihat detail lebih dekat.</p></div>
+        <div class="promo-banner hidden" id="promoBanner"></div>
+        <div class="catalog-tools">
+          <div class="search-field"><span>⌕</span><input type="search" id="productSearch" placeholder="Cari produk, merek, atau kategori..." aria-label="Cari produk" /></div>
+          <div class="category-chips" id="categoryChips"><button class="chip active" data-category="Semua">Semua</button><button class="chip" data-category="Makanan Kucing">Makanan kucing</button><button class="chip" data-category="Makanan Anjing">Makanan anjing</button><button class="chip" data-category="Minuman & Susu">Minuman</button><button class="chip" data-category="Perawatan">Perawatan</button><button class="chip" data-category="Aksesori">Aksesori</button></div>
+        </div>
+        <div class="product-grid" id="productGrid"><div class="loading-state">Memuat katalog Petpaw...</div></div>
+        <div class="catalog-note"><span>ⓘ</span> Harga pada katalog mengikuti daftar awal dan dapat berubah. Konfirmasi ketersediaan serta harga akhir melalui Petpaw sebelum pembayaran. Obat hewan tidak direkomendasikan tanpa arahan dokter hewan.</div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-heading centered"><div class="eyebrow">OUR SERVICES</div><h2>Perawatan terbaik,<br /><em>tanpa repot.</em></h2><p>Pilih layanan, tentukan jadwal, dan dapatkan tiket antrian langsung dari aplikasi.</p></div>
+        <div class="service-grid" id="serviceCards">
+          <article class="service-card service-card-feature"><div class="service-art art-groom">✂<span>✦</span></div><div class="service-content"><span class="service-tag">MOST LOVED</span><h3>Grooming profesional</h3><p>Mandi, pengeringan, potong kuku, hingga styling bulu dengan perhatian pada kenyamanan hewan.</p><button class="text-link" data-book-service="S002">Booking grooming <span>↗</span></button></div></article>
+          <article class="service-card"><div class="service-art art-boarding">⌂<span>♡</span></div><div class="service-content"><span class="service-tag">FEEL AT HOME</span><h3>Penitipan hewan</h3><p>Ruang nyaman dan pemantauan rutin saat kamu memiliki aktivitas di luar rumah.</p><button class="text-link" data-book-service="S004">Booking penitipan <span>↗</span></button></div></article>
+          <article class="service-card"><div class="service-art art-pickup">⌁<span>➜</span></div><div class="service-content"><span class="service-tag">SAMARINDA ONLY</span><h3>Antar jemput</h3><p>Jemput dan antar hewan sesuai jadwal. Layanan terbatas untuk area Kota Samarinda.</p><button class="text-link" data-book-pickup="true">Atur penjemputan <span>↗</span></button></div></article>
+        </div>
+        <div class="booking-strip"><div><span class="strip-icon">✳</span><div><b>Jadwal fleksibel, informasi jelas.</b><small>Admin akan memverifikasi setiap booking sebelum layanan dimulai.</small></div></div><button class="btn btn-primary" id="bookNowBtn">Buat janji temu <span>↗</span></button></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="wrap about-grid"><div class="about-visual"><div class="about-card"><span class="about-spark">✳</span><div class="about-paw">🐾</div><b>Every pet<br />deserves love.</b><small>Petpaw • Samarinda</small></div><div class="about-sticker">MADE<br />WITH<br />CARE</div></div><div class="about-copy"><div class="eyebrow">A LITTLE ABOUT US</div><h2>Bukan sekadar petshop.<br /><em>Kami peduli.</em></h2><p>Petpaw hadir untuk membantu pemilik hewan memberikan perawatan yang praktis, nyaman, dan penuh perhatian. Mulai dari kebutuhan harian hingga grooming dan penitipan, kami ingin setiap kunjungan terasa lebih mudah.</p><div class="about-points"><div><b>01</b><span><strong>Praktis</strong><small>Belanja dan booking dalam satu aplikasi.</small></span></div><div><b>02</b><span><strong>Terpercaya</strong><small>Status layanan dan riwayat tersimpan rapi.</small></span></div><div><b>03</b><span><strong>Personal</strong><small>Komunikasi mudah dengan tim Petpaw.</small></span></div></div><a class="btn btn-outline" href="#contact">Hubungi Petpaw</a></div></div>
+    </section>
+
+    <section class="section section-soft" id="partnership"><div class="wrap"><div class="section-heading centered"><div class="eyebrow">GROW TOGETHER</div><h2>Kolaborasi untuk<br /><em>paw yang lebih bahagia.</em></h2><p>Kami terbuka untuk komunitas, dokter hewan, pemasok, serta mitra yang memiliki kepedulian sama terhadap kesejahteraan hewan.</p></div><div class="partner-grid" id="partnerGrid"><article class="partner-card"><span>01</span><b>Komunitas pecinta hewan</b><small>Program edukasi dan kegiatan komunitas.</small></article><article class="partner-card"><span>02</span><b>Dokter hewan & klinik</b><small>Rujukan dan konsultasi kesehatan hewan.</small></article><article class="partner-card"><span>03</span><b>Brand & supplier</b><small>Kolaborasi produk dan distribusi.</small></article></div></div></section>
+
+    <section class="section reviews-section" id="reviews"><div class="wrap"><div class="section-heading split-heading"><div><div class="eyebrow">KIND WORDS</div><h2>Cerita dari<br /><em>pet parents.</em></h2></div><p>Kepercayaan pelanggan menjadi alasan kami terus meningkatkan kualitas layanan.</p></div><div class="review-grid" id="reviewGrid"></div><div class="review-action"><button class="btn btn-outline" id="writeReviewBtn">Tulis ulasan</button></div></div></section>
+
+    <section class="contact-section" id="contact"><div class="wrap contact-wrap"><div><div class="eyebrow">LET'S TALK</div><h2>Ada yang ingin<br /><em>ditanyakan?</em></h2><p>Konsultasikan kebutuhan hewan kesayanganmu. Tim Petpaw siap membantu melalui WhatsApp.</p><a class="btn btn-white" href="https://wa.me/message/XWLGMJADSJGKL1" target="_blank" rel="noreferrer">Chat WhatsApp <span>↗</span></a></div><div class="contact-side"><div class="contact-line"><span>01</span><div><small>AREA LAYANAN</small><b>Samarinda, Kalimantan Timur</b></div></div><div class="contact-line"><span>02</span><div><small>WHATSAPP</small><b>Customer Care Petpaw</b></div></div><div class="contact-line"><span>03</span><div><small>JAM LAYANAN</small><b>Setiap hari · sesuai konfirmasi admin</b></div></div></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-main"><a class="brand" href="#home"><span class="brand-mark">p<span>✦</span></span><span class="brand-copy"><strong>petpaw</strong><small>care that feels like home</small></span></a><p>Merawat dengan hati, untuk sahabat berbulu yang berarti.</p><div class="footer-links"><a href="#about">Tentang kami</a><a href="#partnership">Kerja sama</a><a href="#reviews">Testimoni</a><a href="https://wa.me/message/XWLGMJADSJGKL1" target="_blank" rel="noreferrer">Hubungi kami</a><button class="footer-admin" id="adminLoginBtn">Admin</button></div></div><div class="wrap footer-bottom"><span>© 2026 Petpaw. All paws reserved.</span><span>Made with care in Samarinda <b>♡</b></span></div></footer>
+
+  <button class="whatsapp-fab" id="whatsappFab" aria-label="Hubungi Petpaw melalui WhatsApp" title="Chat WhatsApp">◔<span>Chat us</span></button>
+  <button class="chat-fab" id="chatFab" aria-label="Buka chat Petpaw" title="Chat langsung">✉</button>
+
+  <!-- Customer / admin authentication -->
+  <div class="modal-backdrop" id="authModal" aria-hidden="true"><div class="modal modal-auth" role="dialog" aria-modal="true" aria-labelledby="authTitle"><button class="modal-close" data-close="authModal" aria-label="Tutup">×</button><div class="modal-kicker">WELCOME TO PETPAW</div><h2 id="authTitle">Senang bertemu<br /><em>kembali.</em></h2><div class="auth-tabs"><button class="auth-tab active" data-auth-mode="login">Masuk</button><button class="auth-tab" data-auth-mode="register">Daftar</button></div><form id="authForm"><label id="authNameWrap" class="form-field hidden">Nama lengkap<input id="authName" autocomplete="name" /></label><label class="form-field">Email<input type="email" id="authEmail" required autocomplete="email" placeholder="nama@email.com" /></label><label class="form-field">Kata sandi<input type="password" id="authPassword" required autocomplete="current-password" minlength="8" placeholder="Minimal 8 karakter" /></label><input type="hidden" id="authRole" value="customer" /><button class="btn btn-primary btn-block" type="submit" id="authSubmit">Masuk ke Petpaw <span>↗</span></button><p class="form-hint" id="authHint">Belum punya akun? Daftar sebagai pelanggan.</p></form></div></div>
+
+  <!-- Product details -->
+  <div class="modal-backdrop" id="productModal" aria-hidden="true"><div class="modal modal-product" role="dialog" aria-modal="true"><button class="modal-close" data-close="productModal" aria-label="Tutup">×</button><div id="productDetail"></div></div></div>
+
+  <!-- Cart -->
+  <aside class="drawer-backdrop" id="cartDrawer" aria-hidden="true"><div class="drawer"><div class="drawer-head"><div><small>YOUR SELECTION</small><h2>Keranjang <em>belanja.</em></h2></div><button class="modal-close" data-close="cartDrawer" aria-label="Tutup">×</button></div><div class="drawer-body" id="cartItems"></div><div class="drawer-foot"><div class="cart-total"><span>Subtotal</span><b id="cartTotal">Rp0</b></div><form id="checkoutForm"><label class="check-row"><input type="checkbox" id="deliveryCheck" /> Antar ke alamat saya (Samarinda)</label><label class="form-field hidden" id="deliveryAddressWrap">Alamat lengkap<input id="deliveryAddress" placeholder="Jalan, kecamatan, Samarinda" /></label><button class="btn btn-primary btn-block" id="checkoutBtn" type="submit">Pesan melalui WhatsApp <span>↗</span></button><small class="form-hint">Admin akan mengonfirmasi stok, ongkir, dan total akhir sebelum pembayaran.</small></form></div></div></aside>
+
+  <!-- Booking -->
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true"><div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="bookingTitle"><button class="modal-close" data-close="bookingModal" aria-label="Tutup">×</button><div class="modal-kicker">BOOK AN APPOINTMENT</div><h2 id="bookingTitle">Atur jadwal <em>perawatan.</em></h2><p class="modal-intro">Isi informasi singkat berikut. Booking akan masuk ke admin untuk diverifikasi.</p><form id="bookingForm" class="form-grid"><label class="form-field">Jenis layanan<select id="bookingService" required></select></label><label class="form-field">Nama hewan<input id="petName" required placeholder="Contoh: Mochi" /></label><label class="form-field">Jenis hewan<select id="petType"><option>Kucing</option><option>Anjing</option><option>Lainnya</option></select></label><label class="form-field">Nomor WhatsApp<input id="bookingPhone" required placeholder="08xxxxxxxxxx" /></label><label class="form-field">Tanggal<input id="bookingDate" required type="date" /></label><label class="form-field">Jam<select id="bookingTime" required></select></label><label class="form-field full-field">Catatan kebutuhan / kondisi hewan<textarea id="petNotes" rows="3" placeholder="Alergi, karakter, kebutuhan khusus, dan lainnya"></textarea></label><label class="check-row full-field"><input type="checkbox" id="pickupCheck" /> Saya membutuhkan layanan antar jemput (khusus Samarinda)</label><label class="form-field full-field hidden" id="pickupAddressWrap">Alamat penjemputan lengkap<input id="pickupAddress" placeholder="Jalan, kecamatan, Samarinda" /></label><div class="booking-summary full-field" id="bookingSummary">Pilih layanan untuk melihat durasi dan estimasi harga.</div><button class="btn btn-primary btn-block full-field" type="submit">Kirim booking & dapatkan tiket <span>↗</span></button></form></div></div>
+
+  <!-- Customer dashboard -->
+  <div class="modal-backdrop" id="accountModal" aria-hidden="true"><div class="modal modal-wide" role="dialog" aria-modal="true"><button class="modal-close" data-close="accountModal" aria-label="Tutup">×</button><div class="modal-kicker">MY PETPAW</div><div class="account-heading"><div><h2>Halo, <em id="accountName">Pet Parent.</em></h2><p>Ringkasan aktivitas dan perawatan hewanmu.</p></div><button class="btn btn-outline btn-small" id="logoutBtn">Keluar</button></div><div class="account-tabs"><button class="account-tab active" data-account-tab="bookings">Booking & tiket</button><button class="account-tab" data-account-tab="orders">Pesanan</button><button class="account-tab" data-account-tab="notifications">Notifikasi</button><button class="account-tab" data-account-tab="chat">Chat</button></div><div id="accountContent" class="account-content"></div></div></div>
+
+  <!-- Live chat -->
+  <div class="chat-panel" id="chatPanel" aria-hidden="true"><div class="chat-head"><div><b>Petpaw Care Team</b><small>Biasanya membalas dengan cepat</small></div><button class="modal-close" id="closeChatBtn">×</button></div><div class="chat-messages" id="chatMessages"><div class="chat-empty">Mulai percakapan dengan tim Petpaw.</div></div><form id="chatForm" class="chat-compose"><input id="chatInput" placeholder="Tulis pesan..." required /><button aria-label="Kirim pesan">➤</button></form></div>
+
+  <!-- Review modal -->
+  <div class="modal-backdrop" id="reviewModal" aria-hidden="true"><div class="modal review-modal" role="dialog" aria-modal="true" aria-labelledby="reviewTitle" aria-describedby="reviewIntro"><button class="modal-close" data-close="reviewModal" aria-label="Tutup formulir ulasan">×</button><div class="modal-kicker">SHARE YOUR EXPERIENCE</div><h2 id="reviewTitle">Ceritakan pengalamanmu.</h2><p class="modal-intro" id="reviewIntro">Masukanmu membantu Petpaw menjaga kualitas layanan.</p><form id="reviewForm" class="review-form"><label class="form-field" for="reviewService">Layanan<select id="reviewService" required></select></label><label class="form-field" for="reviewProvider">Penyedia layanan <span class="optional-label">(opsional)</span><select id="reviewProvider"><option value="">Tidak memilih penyedia tertentu</option></select></label><label class="form-field" for="reviewRating">Peringkat<select id="reviewRating" required><option value="5">★★★★★ — Sangat baik</option><option value="4">★★★★☆ — Baik</option><option value="3">★★★☆☆ — Cukup</option><option value="2">★★☆☆☆ — Kurang</option><option value="1">★☆☆☆☆ — Buruk</option></select></label><label class="form-field" for="reviewText">Ulasan<textarea id="reviewText" rows="5" maxlength="1000" required placeholder="Bagikan pengalamanmu..."></textarea><small class="field-hint">Maksimal 1.000 karakter.</small></label><button class="btn btn-primary btn-block" type="submit">Kirim ulasan</button></form></div></div>
+
+  <!-- Admin dashboard -->
+  <div class="admin-shell" id="adminShell" aria-hidden="true"><aside class="admin-sidebar"><a class="brand admin-brand" href="#home"><span class="brand-mark">p<span>✦</span></span><span class="brand-copy"><strong>petpaw</strong><small>ADMIN WORKSPACE</small></span></a><div class="admin-user"><div class="admin-avatar">PA</div><div><b>Petpaw Admin</b><small>Administrator</small></div></div><nav class="admin-nav"><small>WORKSPACE</small><button class="admin-nav-item active" data-admin-page="overview">▦ <span>Ringkasan</span></button><button class="admin-nav-item" data-admin-page="bookings">◷ <span>Booking & antrean</span><i id="pendingBadge">0</i></button><button class="admin-nav-item" data-admin-page="orders">▣ <span>Pesanan</span></button><button class="admin-nav-item" data-admin-page="services">✂ <span>Layanan & harga</span></button><button class="admin-nav-item" data-admin-page="providers">♙ <span>Penyedia layanan</span></button><small>OPERASIONAL</small><button class="admin-nav-item" data-admin-page="inventory">▤ <span>Inventaris</span></button><button class="admin-nav-item" data-admin-page="finance">↗ <span>Keuangan</span></button><button class="admin-nav-item" data-admin-page="reports">▥ <span>Laporan</span></button><button class="admin-nav-item" data-admin-page="messages">✉ <span>Live chat</span></button><small>SYSTEM</small><button class="admin-nav-item" data-admin-page="settings">⚙ <span>Pengaturan</span></button></nav><button class="admin-exit" id="adminExitBtn">← Kembali ke website</button></aside><section class="admin-main"><header class="admin-topbar"><div><button class="admin-mobile-back" id="adminMobileBack">☰</button><span id="adminBreadcrumb">Workspace / Ringkasan</span></div><div><span class="admin-live"><i></i> Sinkronisasi aktif</span><button class="icon-btn" id="adminRefreshBtn" title="Refresh">↻</button><button class="avatar-btn">PA</button></div></header><div class="admin-content" id="adminContent"><div class="loading-state">Memuat dashboard...</div></div></section></div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <script src="/app.js?v=20261202-2" defer></script>
+</body>
+</html>

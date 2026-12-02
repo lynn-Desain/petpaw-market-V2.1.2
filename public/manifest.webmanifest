@@ -1,0 +1,9 @@
+{
+  "name": "Petpaw Petshop Samarinda",
+  "short_name": "Petpaw",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7fbff",
+  "theme_color": "#258ed5",
+  "icons": [{"src":"/assets/petpaw-mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
